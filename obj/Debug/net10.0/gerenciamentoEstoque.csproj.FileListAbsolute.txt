@@ -1,0 +1,14 @@
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\bin\Debug\net10.0\gerenciamentoEstoque.exe
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\bin\Debug\net10.0\gerenciamentoEstoque.deps.json
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\bin\Debug\net10.0\gerenciamentoEstoque.runtimeconfig.json
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\bin\Debug\net10.0\gerenciamentoEstoque.dll
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\bin\Debug\net10.0\gerenciamentoEstoque.pdb
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.AssemblyInfoInputs.cache
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.AssemblyInfo.cs
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.csproj.CoreCompileInputs.cache
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.dll
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\refint\gerenciamentoEstoque.dll
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.pdb
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\gerenciamentoEstoque.genruntimeconfig.cache
+C:\Users\kaike.nogueira\Documents\C#\gerenciamentoEstoque\obj\Debug\net10.0\ref\gerenciamentoEstoque.dll
